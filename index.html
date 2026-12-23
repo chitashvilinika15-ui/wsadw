@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f7f3">
+    <title>wanderly</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+    <a href="#home" class="logo"><span class="logo-mark">✦</span> wanderly<span>.</span></a>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#offers">Special offers</a>
+        <a href="#favorites">Favorites <span class="nav-heart">♡</span></a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <label class="search-box" aria-label="Search destinations">
+        <span>⌕</span>
+        <input type="search" id="searchInput" placeholder="Where to next?">
+    </label>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+            <div class="eyebrow"><span></span> YOUR NEXT ADVENTURE STARTS HERE</div>
+            <h1>Find your<br> <em>somewhere.</em></h1>
+            <p>Beautiful places. Unforgettable moments.<br>Let’s find a trip that feels like you.</p>
+            <a href="#destinations" class="main-button">Explore destinations <span>↗</span></a>
+            <div class="hero-note"><span>✦</span> A little inspiration goes a long way</div>
+        </div>
+        <div class="hero-caption">COLLECT MOMENTS, NOT THINGS</div>
+    </section>
+
+    <section class="intro-strip">
+        <div><strong>12</strong><span>handpicked destinations</span></div>
+        <i></i>
+        <div><strong>4.8<small>★</small></strong><span>average traveler rating</span></div>
+        <i></i>
+        <div><strong>Always</strong><span>somewhere worth exploring</span></div>
+    </section>
+
+    <section class="page-section" id="destinations">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow dark">A WORLD OF POSSIBILITIES</p>
+                <h2>Popular <em>destinations</em></h2>
+            </div>
+            <p>From city lights to quiet coastlines,<br>your next favorite place is waiting.</p>
+        </div>
+        <div class="destination-grid" id="destinationList"></div>
+    </section>
+
+    <section class="page-section offers-section" id="offers">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow dark">GOOD TRIPS, EVEN BETTER PRICES</p>
+                <h2>Special <em>offers</em></h2>
+            </div>
+            <p>More adventure for less.<br>Explore these limited-time favorites.</p>
+        </div>
+        <div class="destination-grid" id="offersList"></div>
+    </section>
+
+    <section class="favorites-section page-section" id="favorites">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow dark">YOUR PERSONAL SHORTLIST</p>
+                <h2>Places you <em>love</em></h2>
+            </div>
+            <p>Save the places that make you dream.<br>They’ll be right here when you return.</p>
+        </div>
+        <div class="destination-grid" id="favoritesList">
+            <div class="empty-state">
+                <span>♡</span>
+                <h3>Your wish list is waiting</h3>
+                <p>Tap the heart on any destination to save it here.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+        <div class="booking-copy">
+            <p class="eyebrow">LET’S MAKE IT HAPPEN</p>
+            <h2>Your next story<br>starts <em>here.</em></h2>
+            <p>Pick a destination and tell us a little about your trip. Your adventure is closer than you think.</p>
+            <div class="booking-perk">✦ &nbsp;Simple planning, beautiful journeys</div>
+        </div>
+
+        <form id="bookingForm" class="booking-form">
+            <h3>Plan your getaway</h3>
+            <p class="form-subtitle">A few details and you’re on your way.</p>
+
+            <div class="form-row">
+                <div class="form-field">
+                    <label for="userName">Your name</label>
+                    <input type="text" id="userName" placeholder="Alex Morgan" required>
+                </div>
+                <div class="form-field">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" placeholder="alex@email.com" required>
+                </div>
+            </div>
+
+            <div class="form-field">
+                <label for="destinationSelect">Where would you like to go?</label>
+                <select id="destinationSelect" required>
+                    <option value="">Choose your destination</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <div class="form-field">
+                    <label for="travelers">Travelers</label>
+                    <input type="number" id="travelers" min="1" value="1" required>
+                </div>
+                <div class="form-field">
+                    <label for="days">Number of days</label>
+                    <input type="number" id="days" min="1" value="7" required>
+                </div>
+            </div>
+
+            <button type="submit" class="main-button form-submit">
+                Review my trip <span>↗</span>
+            </button>
+            <p class="form-footnote">No payment required to send your trip request.</p>
+        </form>
+    </section>
+</main>
+
+<footer id="contact">
+    <a href="#home" class="logo footer-logo">
+        <span class="logo-mark">✦</span> wanderly<span>.</span>
+    </a>
+    <p>Go somewhere. Feel something. Remember everything.</p>
+    <div class="footer-links">
+        <a href="mailto:hello@travelguide.com">hello@travelguide.com</a>
+        <a href="tel:+995555123456">+995 555 123 456</a>
+        <a href="https://instagram.com">Instagram ↗</a>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 Wanderly. Made for curious souls.</span>
+        <a href="#home">Back to top ↑</a>
+    </div>
+</footer>
+
+<button class="back-to-top" id="topButton" aria-label="Back to top">↑</button>
+</body>
+</html>
